@@ -7,7 +7,7 @@ namespace dz9
     internal class Program
     {
         static void Main(string[] args)
-        {//игры по порядку, за каждую рандомные баллы у команд, в конце баллы суммируются и выводится рейтинг.
+        {
             var teams = new List<Team>();
             var russia = new Team(Russia, 0, 15);
             teams.Add(russia);
