@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tumakov9", "Tumakov9\Tumakov9.csproj", "{43444968-CD0B-4272-B3B4-C207D0481540}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dz9", "dz9\dz9.csproj", "{C254C546-8F3B-490B-BAFE-A66C82715B14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43444968-CD0B-4272-B3B4-C207D0481540}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43444968-CD0B-4272-B3B4-C207D0481540}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43444968-CD0B-4272-B3B4-C207D0481540}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43444968-CD0B-4272-B3B4-C207D0481540}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C254C546-8F3B-490B-BAFE-A66C82715B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C254C546-8F3B-490B-BAFE-A66C82715B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C254C546-8F3B-490B-BAFE-A66C82715B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C254C546-8F3B-490B-BAFE-A66C82715B14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9788B21-93D5-48B6-96FC-2E8FBBF4A135}
+	EndGlobalSection
+EndGlobal
